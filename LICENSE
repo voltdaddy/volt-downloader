@@ -1,0 +1,67 @@
+Volt Downloader License v1.0
+============================
+
+Copyright (c) 2026 voltdaddy (https://github.com/voltdaddy)
+All rights reserved.
+
+This license covers the Volt Downloader application, its source code, documentation,
+artwork, screenshots and any other original material in this repository (the "Software").
+Third-party components are covered by their own licenses (see section 8).
+
+By downloading, installing or using the Software you agree to the terms below. If you do
+not agree, do not download, install or use the Software.
+
+1. FREE PERSONAL USE
+   You may download, install and use the Software free of charge for personal,
+   non-commercial purposes on devices that you own or control. "Personal use" means using
+   the app yourself to download material you are allowed to download.
+
+2. NO REDISTRIBUTION
+   You may not copy, publish, upload, mirror, host, distribute, sublicense, sell, rent,
+   lease, lend or otherwise make the Software, the installer, or any part of it available
+   to any third party, whether modified or unmodified. This includes republishing it on
+   another repository, website, download portal, app store, or as part of another product
+   or service.
+
+3. NO DERIVATIVE WORKS
+   You may not modify, adapt, translate, or create derivative works from the Software, and
+   you may not incorporate any part of its source code, assets or documentation into another
+   project. You may not remove, hide or alter any copyright, license or attribution notice.
+
+4. NO MISREPRESENTATION
+   You may not claim authorship of the Software, present it as your own product, or use the
+   Volt Downloader name, logo or screenshots in a way that suggests you created or own it.
+
+5. NO COMMERCIAL USE
+   Commercial use of any kind requires prior written permission from the copyright holder.
+   Examples of commercial use include selling the app, bundling it with a paid product,
+   offering it as a paid service, or using it in a business workflow for revenue.
+
+6. CONTRIBUTIONS
+   If you submit a pull request, patch, issue text or other contribution, you grant the
+   copyright holder a perpetual, worldwide, royalty-free, irrevocable license to use,
+   reproduce, modify and distribute that contribution as part of the Software. Submitting a
+   contribution does not give you any rights to reuse the project.
+
+7. NO WARRANTY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+   INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR
+   PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY
+   CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
+   ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+   THE SOFTWARE.
+
+8. THIRD-PARTY COMPONENTS
+   The installer bundles or uses third-party software, including yt-dlp (Unlicense),
+   FFmpeg (LGPL/GPL, depending on the build), Deno (MIT), Tauri, React and other open-source
+   dependencies. Those components remain under their own licenses and copyright notices.
+   This license does not override, restrict or replace those licenses. If there is a conflict
+   for a third-party component, that component's own license applies to that component.
+
+9. TERMINATION
+   Your rights under this license terminate automatically if you breach any term above.
+   On termination you must stop using the Software and delete all copies you hold.
+
+10. PERMISSIONS
+    For commercial licensing, redistribution permission or any other exception, contact the
+    copyright holder through https://github.com/voltdaddy.

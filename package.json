@@ -2,6 +2,32 @@
   "name": "volt-downloader",
   "private": true,
   "version": "0.1.0",
+  "description": "Free universal video downloader for Windows - YouTube, YouTube Shorts, TikTok, Instagram, Facebook, Pinterest, X, Vimeo and 1800+ sites. MP4 up to 4K, MP3 up to 320 kbps, subtitles and transcripts.",
+  "author": "voltdaddy (https://github.com/voltdaddy)",
+  "license": "SEE LICENSE IN LICENSE",
+  "homepage": "https://github.com/voltdaddy/volt-downloader#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/voltdaddy/volt-downloader.git"
+  },
+  "bugs": {
+    "url": "https://github.com/voltdaddy/volt-downloader/issues"
+  },
+  "keywords": [
+    "video-downloader",
+    "youtube-downloader",
+    "youtube-shorts",
+    "tiktok-downloader",
+    "instagram-downloader",
+    "facebook-downloader",
+    "pinterest-downloader",
+    "mp3-downloader",
+    "windows",
+    "tauri",
+    "rust",
+    "yt-dlp",
+    "ffmpeg"
+  ],
   "type": "module",
   "scripts": {
     "dev": "vite",

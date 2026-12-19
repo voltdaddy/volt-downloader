@@ -1,8 +1,10 @@
 [package]
 name = "volt"
 version = "0.1.0"
-description = "Volt Downloader"
-authors = ["Volt"]
+description = "Volt Downloader - free universal video downloader for Windows"
+authors = ["voltdaddy"]
+license-file = "../LICENSE"
+repository = "https://github.com/voltdaddy/volt-downloader"
 edition = "2021"
 rust-version = "1.77"
 
