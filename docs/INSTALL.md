@@ -12,7 +12,7 @@ Open the latest release page:
 Download the file named:
 
 ```
-Volt Downloader_0.1.0_x64-setup.exe
+Volt-Downloader_0.1.0_x64-setup.exe
 ```
 
 The installer is about **108 MB** because it contains the download engine (yt-dlp), the media

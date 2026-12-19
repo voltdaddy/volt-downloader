@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://voltdaddy.github.io/volt-downloader/sitemap.xml

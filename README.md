@@ -51,7 +51,7 @@ server. Everything happens on your own PC, and your browser cookies never leave 
 > **Windows 10 or 11 (64-bit)** · per-user install · **no administrator rights required**
 
 1. Open **[Releases → latest](https://github.com/voltdaddy/volt-downloader/releases/latest)**.
-2. Download **`Volt Downloader_0.1.0_x64-setup.exe`**.
+2. Download **`Volt-Downloader_0.1.0_x64-setup.exe`**.
 3. Run the installer. It installs into `%LOCALAPPDATA%\Volt Downloader` — no admin prompt.
 4. If Windows SmartScreen appears (the build is not code-signed yet), click
    **More info → Run anyway**.

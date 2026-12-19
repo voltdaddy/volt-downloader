@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Volt Downloader — Free Video Downloader for Windows | YouTube, TikTok, Instagram, Facebook, Pinterest</title>
+  <meta name="description" content="Volt Downloader is a free universal video downloader for Windows 10/11. Download YouTube, YouTube Shorts, TikTok, Instagram Reels, Facebook, Pinterest and 1800+ sites in 4K MP4 or MP3 (320 kbps), with subtitles. No ads, no account.">
+  <meta name="keywords" content="video downloader for Windows, free video downloader, YouTube downloader, YouTube Shorts downloader, YouTube to MP3, TikTok downloader, Instagram Reels downloader, Facebook video downloader, Pinterest video downloader, Twitter video downloader, Vimeo downloader, 4K video downloader, MP3 downloader, subtitle downloader, yt-dlp GUI, Volt Downloader">
+  <meta name="author" content="voltdaddy">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0b0908">
+  <link rel="canonical" href="https://voltdaddy.github.io/volt-downloader/">
+  <link rel="icon" type="image/png" href="icon.png">
+  <link rel="apple-touch-icon" href="icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Volt Downloader">
+  <meta property="og:title" content="Volt Downloader — Free Universal Video Downloader for Windows">
+  <meta property="og:description" content="Download YouTube videos & Shorts, TikTok, Instagram Reels, Facebook, Pinterest, X/Twitter and 1800+ sites in 4K MP4 or MP3. Free, no ads, no account, subtitles included.">
+  <meta property="og:url" content="https://voltdaddy.github.io/volt-downloader/">
+  <meta property="og:image" content="https://voltdaddy.github.io/volt-downloader/screenshots/home-analyzed.png">
+  <meta property="og:image:alt" content="Volt Downloader analyzing a YouTube link with 2160p60 format options">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Volt Downloader — Free Universal Video Downloader for Windows">
+  <meta name="twitter:description" content="Download YouTube, Shorts, TikTok, Instagram, Facebook, Pinterest & 1800+ sites in 4K MP4 or MP3. Free for Windows 10/11.">
+  <meta name="twitter:image" content="https://voltdaddy.github.io/volt-downloader/screenshots/home-analyzed.png">
+  <style>
+    :root { --bg:#0b0908; --panel:#110e0c; --card:#171310; --line:#2b2420; --line2:#3a302a; --text:#f4ede5; --muted:#a99c90; --dim:#7c7067; --accent:#f5a623; --accent2:#ffc53d; --ok:#77d69b; --radius:10px; }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin:0; background:var(--bg); color:var(--text); font:16px/1.65 "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif; -webkit-font-smoothing:antialiased; }
+    a { color: var(--accent2); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    img { max-width: 100%; height: auto; display: block; }
+    .wrap { width: min(1120px, 92vw); margin: 0 auto; }
+    header { position: sticky; top: 0; z-index: 20; background: rgba(11,9,8,.94); border-bottom: 1px solid var(--line); }
+    .nav { display:flex; align-items:center; gap: 22px; min-height: 62px; }
+    .brand { display:flex; align-items:center; gap:10px; font-weight:700; letter-spacing:.2px; color:var(--text); font-size:17px; }
+    .brand img { width: 30px; height: 30px; border-radius: 7px; }
+    .brand span { color: var(--accent); }
+    nav.links { display:flex; gap: 18px; margin-left: auto; font-size: 14px; }
+    nav.links a { color: var(--muted); }
+    nav.links a:hover { color: var(--text); text-decoration:none; }
+    .btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; border:1px solid transparent; border-radius: 8px; padding: 11px 18px; font-weight: 700; font-size: 15px; line-height:1.2; text-decoration:none; transition: background .15s, border-color .15s; }
+    .btn:hover { text-decoration:none; }
+    .btn-primary { background: var(--accent); color:#16110b; }
+    .btn-primary:hover { background: var(--accent2); }
+    .btn-ghost { border-color: var(--line2); color: var(--text); background: var(--card); }
+    .btn-ghost:hover { border-color: var(--accent); }
+    .btn-sm { padding: 8px 13px; font-size: 13px; }
+    .hero { padding: 58px 0 34px; display:grid; grid-template-columns: 1.05fr .95fr; gap: 44px; align-items:center; }
+    .pill { display:inline-flex; gap:8px; align-items:center; border:1px solid var(--line2); background:var(--card); color:var(--muted); border-radius: 999px; padding: 5px 12px; font-size: 12.5px; letter-spacing:.2px; }
+    .pill b { color: var(--accent2); font-weight:600; }
+    h1 { font-size: clamp(32px, 4.4vw, 52px); line-height: 1.08; letter-spacing: -1.2px; margin: 18px 0 16px; }
+    h1 span { color: var(--accent); }
+    .lead { font-size: 18px; color: #cdbfb3; margin: 0 0 26px; max-width: 58ch; }
+    .cta-row { display:flex; flex-wrap:wrap; gap: 12px; align-items:center; }
+    .meta-line { margin-top: 14px; color: var(--dim); font-size: 13px; }
+    .shot { border:1px solid var(--line); border-radius: 14px; overflow:hidden; background: var(--panel); }
+    .shot img { width: 100%; }
+    .shot figcaption { font-size: 12.5px; color: var(--dim); padding: 9px 13px; border-top:1px solid var(--line); }
+    section { padding: 46px 0; }
+    h2 { font-size: clamp(24px, 2.8vw, 34px); line-height:1.15; letter-spacing:-.5px; margin: 0 0 10px; }
+    .sub { color: var(--muted); margin: 0 0 26px; max-width: 74ch; }
+    .chips { display:flex; flex-wrap:wrap; gap: 9px; }
+    .chip { border:1px solid var(--line2); background: var(--card); color:#d9ccc0; border-radius: 999px; padding: 6px 13px; font-size: 13.5px; white-space: nowrap; }
+    .grid3 { display:grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .grid4 { display:grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; }
+    .card h3 { margin: 0 0 7px; font-size: 16.5px; }
+    .card p { margin: 0; color: var(--muted); font-size: 14.5px; }
+    .ico { width: 30px; height: 30px; border-radius: 7px; background: #2a2015; color: var(--accent2); display:flex; align-items:center; justify-content:center; font-size: 16px; margin-bottom: 12px; }
+    .gallery { display:grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .demo { margin-top: 16px; }
+    .steps { display:grid; grid-template-columns: repeat(3, 1fr); gap: 16px; counter-reset: step; }
+    .step { position: relative; padding-top: 22px; }
+    .step::before { counter-increment: step; content: counter(step); position:absolute; top: -10px; left: 0; width: 30px; height: 30px; border-radius: 50%; background: var(--accent); color:#16110b; font-weight: 800; display:flex; align-items:center; justify-content:center; font-size: 15px; }
+    .step h3 { margin: 14px 0 6px; font-size: 17px; }
+    .step p { margin: 0; color: var(--muted); font-size: 14.5px; }
+    .note { border-left: 3px solid var(--accent); background: var(--card); border-radius: 0 8px 8px 0; padding: 13px 16px; color: #cdbfb3; font-size: 14px; margin-top: 22px; }
+    .split { display:grid; grid-template-columns: 1fr 1fr; gap: 34px; align-items:start; }
+    ul.checks { list-style:none; padding:0; margin:0; display:grid; gap: 10px; }
+    ul.checks li { padding-left: 26px; position:relative; color:#d7cbc0; font-size: 15px; }
+    ul.checks li::before { content:"✓"; position:absolute; left:0; top:0; color: var(--ok); font-weight:800; }
+    details.faq { border:1px solid var(--line); background:var(--card); border-radius: var(--radius); padding: 15px 18px; margin-bottom: 10px; }
+    details.faq summary { cursor:pointer; font-weight: 600; font-size: 15.5px; color: var(--text); }
+    details.faq p { margin: 10px 0 0; color: var(--muted); font-size: 14.5px; }
+    .legal { color: var(--dim); font-size: 13px; }
+    footer { border-top:1px solid var(--line); padding: 30px 0 44px; color: var(--dim); font-size: 13.5px; }
+    footer .foot { display:flex; flex-wrap:wrap; gap: 12px 28px; justify-content:space-between; align-items:center; }
+    footer a { color: var(--muted); }
+    .kw { color: #5f554e; font-size: 12px; line-height: 1.7; margin-top: 18px; }
+    @media (max-width: 900px) {
+      .hero { grid-template-columns: 1fr; gap: 28px; padding-top: 38px; }
+      .grid3, .grid4, .steps { grid-template-columns: 1fr 1fr; }
+      .split { grid-template-columns: 1fr; }
+      nav.links { display:none; }
+    }
+    @media (max-width: 600px) {
+      .grid3, .grid4, .steps, .gallery { grid-template-columns: 1fr; }
+      .nav { gap: 12px; }
+      .btn { width: 100%; }
+      .cta-row { flex-direction: column; align-items: stretch; }
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Volt Downloader",
+    "alternateName": "Volt Universal Video Downloader",
+    "applicationCategory": "MultimediaApplication",
+    "applicationSubCategory": "Video Downloader",
+    "operatingSystem": "Windows 10, Windows 11",
+    "softwareVersion": "0.1.0",
+    "fileSize": "108.42MB",
+    "downloadUrl": "https://github.com/voltdaddy/volt-downloader/releases/latest",
+    "installUrl": "https://github.com/voltdaddy/volt-downloader/releases/latest",
+    "softwareHelp": "https://github.com/voltdaddy/volt-downloader/blob/main/docs/INSTALL.md",
+    "screenshot": [
+      "https://voltdaddy.github.io/volt-downloader/screenshots/home-analyzed.png",
+      "https://voltdaddy.github.io/volt-downloader/screenshots/downloads-queue.png",
+      "https://voltdaddy.github.io/volt-downloader/screenshots/repeat-downloads.png",
+      "https://voltdaddy.github.io/volt-downloader/screenshots/settings.png"
+    ],
+    "description": "Free universal video downloader for Windows 10/11. Download YouTube videos and Shorts, TikTok, Instagram Reels, Facebook, Pinterest, X/Twitter, Vimeo and 1800+ sites in 4K MP4 or MP3 (320 kbps), with subtitles and transcripts, pause/resume and unlimited repeat downloads.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "license": "https://github.com/voltdaddy/volt-downloader/blob/main/LICENSE",
+    "author": { "@type": "Person", "name": "voltdaddy", "url": "https://github.com/voltdaddy" },
+    "featureList": [
+      "Download YouTube videos up to 4K / 2160p60",
+      "Download YouTube Shorts, TikTok, Instagram Reels, Facebook and Pinterest videos",
+      "Extract MP3, M4A, OPUS, WAV and FLAC audio up to 320 kbps",
+      "Download subtitles and transcripts as TXT or SRT",
+      "Pause and resume downloads, recover after crash or power cut",
+      "Unlimited numbered repeat downloads",
+      "Browser cookies for login-walled sites (Firefox recommended)",
+      "Dark and light themes, no ads, no account, no telemetry"
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "How do I download a YouTube video for free on Windows?", "acceptedAnswer": { "@type": "Answer", "text": "Install Volt Downloader for Windows 10 or 11, paste the YouTube link into the app and press Paste & Analyze. Choose a resolution such as 1080p or 2160p60, then press Download Video. The MP4 is saved to the folder shown at the bottom of the window." } },
+      { "@type": "Question", "name": "Can I download YouTube Shorts, TikTok, Instagram Reels, Facebook and Pinterest videos?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Paste a public link from YouTube, YouTube Shorts, TikTok, Instagram, Facebook, Pinterest, X/Twitter, Vimeo, Reddit or any of 1800+ supported sites into the same input box and press Analyze." } },
+      { "@type": "Question", "name": "How do I convert a video to MP3?", "acceptedAnswer": { "@type": "Answer", "text": "Analyze the video link, use Download Audio Only, and choose MP3 up to 320 kbps, M4A, OPUS, WAV or FLAC. Volt Downloader extracts the audio with FFmpeg after downloading." } },
+      { "@type": "Question", "name": "Is Volt Downloader free?", "acceptedAnswer": { "@type": "Answer", "text": "Volt Downloader is free for personal, non-commercial use. There are no ads, no account and no telemetry. The source code is available under a personal-use license that does not allow redistribution, resale or claiming it as your own." } },
+      { "@type": "Question", "name": "Does Volt Downloader need administrator rights?", "acceptedAnswer": { "@type": "Answer", "text": "No. The per-user installer installs into %LOCALAPPDATA%\\Volt Downloader and does not require an administrator password." } },
+      { "@type": "Question", "name": "Can I download the same video multiple times?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, unlimited times. Volt Downloader detects that the file exists and creates a numbered copy such as Title [id] (2).mp4, (3), (4) and so on without overwriting earlier downloads, which also avoids many repeat-request 403 errors." } }
+    ]
+  }
+  </script>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top"><img src="icon.png" alt="Volt Downloader icon"><span>Volt</span> Downloader</a>
+    <nav class="links" aria-label="Main navigation">
+      <a href="#sites">Supported sites</a>
+      <a href="#features">Features</a>
+      <a href="#screenshots">Screenshots</a>
+      <a href="#install">Install</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-primary btn-sm" href="https://github.com/voltdaddy/volt-downloader/releases/latest">Download</a>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap hero">
+    <div>
+      <span class="pill"><b>FREE</b> · Windows 10 / 11 · No ads · No account</span>
+      <h1>The free <span>universal video downloader</span> for Windows</h1>
+      <p class="lead">Save YouTube videos and Shorts, TikTok, Instagram Reels, Facebook, Pinterest, X/Twitter, Vimeo and 1800+ other sites in up to <strong>4K MP4</strong>, or extract <strong>MP3 audio up to 320 kbps</strong> — with subtitles, pause/resume and unlimited repeat downloads.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://github.com/voltdaddy/volt-downloader/releases/latest">⬇ Download for Windows — v0.1.0</a>
+        <a class="btn btn-ghost" href="https://github.com/voltdaddy/volt-downloader">View on GitHub</a>
+      </div>
+      <p class="meta-line">108 MB installer · per-user install, no admin rights · Windows 10/11 64-bit · Local downloads only</p>
+    </div>
+    <figure class="shot" style="margin:0">
+      <img src="screenshots/home-analyzed.png" alt="Volt Downloader for Windows analyzing a YouTube link and showing 2160p60 AV1 MP4 format choices" width="1256" height="849" fetchpriority="high">
+      <figcaption>Paste a link → Analyze → pick resolution or audio → Download</figcaption>
+    </figure>
+  </div>
+
+  <section id="sites">
+    <div class="wrap">
+      <h2>One video downloader for YouTube, TikTok, Instagram, Facebook, Pinterest &amp; 1800+ sites</h2>
+      <p class="sub">Volt Downloader is powered by the yt-dlp extractor database, so you don't need a different downloader for every website. Paste a public link and it finds the real formats the site offers.</p>
+      <div class="chips">
+        <span class="chip">YouTube (4K / 2160p60)</span>
+        <span class="chip">YouTube Shorts</span>
+        <span class="chip">YouTube to MP3</span>
+        <span class="chip">TikTok</span>
+        <span class="chip">Instagram Reels</span>
+        <span class="chip">Instagram posts</span>
+        <span class="chip">Facebook Watch &amp; Reels</span>
+        <span class="chip">Pinterest videos</span>
+        <span class="chip">X / Twitter videos</span>
+        <span class="chip">Vimeo</span>
+        <span class="chip">Reddit</span>
+        <span class="chip">Twitch clips</span>
+        <span class="chip">Dailymotion</span>
+        <span class="chip">Streamable</span>
+        <span class="chip">SoundCloud</span>
+        <span class="chip">Bandcamp</span>
+        <span class="chip">Bilibili</span>
+        <span class="chip">Direct .mp4 / HLS .m3u8 links</span>
+        <span class="chip">+ 1800 more via yt-dlp</span>
+      </div>
+      <div class="note">Not supported: DRM streaming services (Netflix, Prime Video, Disney+), paid or private content you cannot access, and playlist/channel links (single videos only in v1.0). Volt Downloader does not bypass DRM, paywalls or private access.</div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap">
+      <h2>Everything a Windows video downloader should do</h2>
+      <p class="sub">Built with Tauri 2 and a Rust core — small, fast and private. No Electron, no background service, no uploads to someone else's server.</p>
+      <div class="grid3">
+        <div class="card"><div class="ico">▶</div><h3>Real format picker</h3><p>Choose 2160p60 / 1440p / 1080p60 / 720p, AV1 / H.264 / VP9, HDR, MP4 / MKV / WebM, separate audio languages and tracks — exactly what the site offers.</p></div>
+        <div class="card"><div class="ico">♫</div><h3>Audio extraction</h3><p>Convert videos to MP3, M4A, OPUS, WAV or FLAC with a quality selector up to 320 kbps, merged or extracted with FFmpeg.</p></div>
+        <div class="card"><div class="ico">≡</div><h3>Subtitles &amp; transcripts</h3><p>Read captions for a link before downloading, switch languages, copy the text, or save .txt and .srt with or without timestamps. No extra model download.</p></div>
+        <div class="card"><div class="ico">⏸</div><h3>Pause, resume, recover</h3><p>Pause and resume byte-exactly, cancel cleanly, and continue after a crash, power cut or internet drop from the saved .part file.</p></div>
+        <div class="card"><div class="ico">∞</div><h3>Unlimited repeat downloads</h3><p>Downloading the same link again never overwrites or errors: Volt creates numbered copies like Title [id] (2).mp4, (3), (4) and so on, unlimited times.</p></div>
+        <div class="card"><div class="ico">↻</div><h3>Automatic retries</h3><p>Temporary 403, 429, 5xx, timeouts and TikTok WAF windows are retried automatically with cookie-mode fallback, so the job finishes instead of failing.</p></div>
+        <div class="card"><div class="ico">🍪</div><h3>Browser cookies</h3><p>Use your own Firefox session (recommended) for login-walled sites like Instagram or private Facebook. Cookies stay on your PC and are never uploaded.</p></div>
+        <div class="card"><div class="ico">⤓</div><h3>yt-dlp updater built in</h3><p>When a site changes, Settings → Download engine → Check for update fetches a fresh yt-dlp without reinstalling the app.</p></div>
+        <div class="card"><div class="ico">◎</div><h3>Private &amp; ad-free</h3><p>No ads, no account, no telemetry, no background service. Downloads go straight from the site to your folder.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="screenshots">
+    <div class="wrap">
+      <h2>Volt Downloader screenshots &amp; demo</h2>
+      <p class="sub">The real app (v0.1.0, dark theme) — flat UI, zero clutter.</p>
+      <div class="gallery">
+        <figure class="shot" style="margin:0"><img src="screenshots/home-analyzed.png" alt="Analyze a YouTube video and choose 2160p60 MP4 or MP3 audio" loading="lazy" width="1256" height="849"><figcaption>Analyze &amp; pick format — YouTube up to 2160p60</figcaption></figure>
+        <figure class="shot" style="margin:0"><img src="screenshots/downloads-queue.png" alt="Volt Downloader downloads and queue with pause and cancel buttons" loading="lazy" width="1256" height="849"><figcaption>Downloads &amp; Queue — pause, resume, cancel</figcaption></figure>
+        <figure class="shot" style="margin:0"><img src="screenshots/repeat-downloads.png" alt="Finished downloads showing repeated copies of the same video with numbered names" loading="lazy" width="1256" height="849"><figcaption>Finished — repeat downloads become numbered copies</figcaption></figure>
+        <figure class="shot" style="margin:0"><img src="screenshots/settings.png" alt="Volt Downloader settings: theme, download folder, Firefox cookies and yt-dlp update" loading="lazy" width="1256" height="849"><figcaption>Settings — theme, folder, browser cookies, engine update</figcaption></figure>
+      </div>
+      <figure class="shot demo"><img src="screenshots/demo.gif" alt="Animated demo of Volt Downloader: analyze a link, queue a download, view finished files and settings" loading="lazy" width="1100" height="744"><figcaption>Demo — analyze → queue → finished → settings</figcaption></figure>
+    </div>
+  </section>
+
+  <section id="install">
+    <div class="wrap">
+      <h2>How to install Volt Downloader on Windows</h2>
+      <p class="sub">Windows 10 or 11 (64-bit), about 350 MB free disk space, and the Microsoft Edge WebView2 Runtime (preinstalled on Windows 11 and most Windows 10 PCs).</p>
+      <div class="steps">
+        <div class="card step"><h3>Download the installer</h3><p>Get <strong>Volt-Downloader_0.1.0_x64-setup.exe</strong> (108 MB) from the <a href="https://github.com/voltdaddy/volt-downloader/releases/latest">latest GitHub release</a>. Verify it against the published SHA-256 checksum if you want.</p></div>
+        <div class="card step"><h3>Run it — no admin needed</h3><p>The per-user NSIS installer puts Volt Downloader in <code>%LOCALAPPDATA%\Volt Downloader</code>. If SmartScreen appears, click <strong>More info → Run anyway</strong> (unsigned build).</p></div>
+        <div class="card step"><h3>Paste a link &amp; download</h3><p>Open Volt Downloader, paste a YouTube, TikTok, Instagram, Facebook, Pinterest or any other video link, press <strong>Paste &amp; Analyze</strong>, pick a format, then <strong>Download Video</strong>.</p></div>
+      </div>
+      <div class="split" style="margin-top:34px">
+        <div>
+          <h2 style="font-size:24px">Why Volt Downloader instead of a web downloader?</h2>
+          <ul class="checks">
+            <li><strong>No ads, pop-ups or fake download buttons</strong> — it's a native Windows desktop app.</li>
+            <li><strong>Your video never touches a third-party server</strong> — the download goes from the site straight to your PC.</li>
+            <li><strong>Up to 4K / 2160p60 and 320 kbps MP3</strong> — real format lists, not a single compressed stream.</li>
+            <li><strong>Subtitles &amp; transcripts</strong> in .txt or .srt, with language selection.</li>
+            <li><strong>Long downloads survive interruptions</strong> — pause/resume, crash and power-cut recovery.</li>
+            <li><strong>Small footprint</strong> — Tauri 2 + Rust, no Electron, no account, no telemetry.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Supported requirements</h3>
+          <ul class="checks" style="margin-top:10px">
+            <li>Windows 10 / Windows 11, 64-bit</li>
+            <li>Microsoft Edge WebView2 Runtime</li>
+            <li>~350 MB for the app (bundles yt-dlp, FFmpeg, Deno)</li>
+            <li>Internet connection + space for your downloads</li>
+            <li>Installs per user in <code>%LOCALAPPDATA%</code> — no administrator password</li>
+          </ul>
+          <p style="margin-top:14px;color:var(--muted);font-size:14px">Full guide: <a href="https://github.com/voltdaddy/volt-downloader/blob/main/docs/INSTALL.md">docs/INSTALL.md</a> · Uninstall from Windows Settings → Apps or <code>uninstall.exe</code>. Your downloaded files are not deleted.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <h2>Frequently asked questions</h2>
+      <p class="sub">About the free Windows video downloader, supported sites and how it works.</p>
+      <details class="faq" open><summary>How do I download a YouTube video for free on Windows?</summary><p>Install Volt Downloader for Windows 10 or 11, paste the YouTube link into the app and press <strong>Paste &amp; Analyze</strong>. Choose a resolution such as 1080p or 2160p60, then press <strong>Download Video</strong>. The MP4 is saved to the folder shown at the bottom of the window.</p></details>
+      <details class="faq"><summary>Can I download YouTube Shorts, TikTok, Instagram Reels, Facebook and Pinterest videos?</summary><p>Yes. Paste a public link from YouTube, YouTube Shorts, TikTok, Instagram, Facebook, Pinterest, X/Twitter, Vimeo, Reddit or any of 1800+ supported sites into the same input box and press Analyze. There is no separate mode per site.</p></details>
+      <details class="faq"><summary>How do I convert a video to MP3?</summary><p>Analyze the video link, use <strong>Download Audio Only</strong>, and choose <strong>MP3</strong> (up to 320 kbps), M4A, OPUS, WAV or FLAC. Volt Downloader extracts the audio with FFmpeg after downloading.</p></details>
+      <details class="faq"><summary>Is Volt Downloader free? Can I redistribute it?</summary><p>Volt Downloader is free for personal, non-commercial use — no ads, no account, no telemetry. It is source-available under a personal-use license: you may not redistribute, republish, sell, modify or claim it as your own. See the <a href="https://github.com/voltdaddy/volt-downloader/blob/main/LICENSE">LICENSE</a>.</p></details>
+      <details class="faq"><summary>Does Volt Downloader need administrator rights?</summary><p>No. The per-user installer installs into <code>%LOCALAPPDATA%\Volt Downloader</code> and does not require an administrator password.</p></details>
+      <details class="faq"><summary>Can I download the same video multiple times?</summary><p>Yes, unlimited times. Volt detects that the file exists and creates a numbered copy such as <code>Title [id] (2).mp4</code>, <code>(3)</code>, <code>(4)</code> and so on without overwriting earlier downloads. This also avoids many repeat-request 403 errors.</p></details>
+      <details class="faq"><summary>Why is Firefox recommended for Instagram / login-walled sites?</summary><p>Newer Chrome, Edge and Brave builds encrypt cookies with Windows App-Bound Encryption, which yt-dlp cannot decrypt. Firefox cookies are readable and work reliably. Volt also sends the browser's matching User-Agent, which avoids TikTok session 403 errors.</p></details>
+      <details class="faq"><summary>What sites are not supported?</summary><p>DRM-protected streaming services (Netflix, Prime Video, Disney+), paid or private content you cannot access, and playlist/channel URLs (single videos only in v1.0). Volt Downloader does not bypass DRM, paywalls or private access.</p></details>
+      <details class="faq"><summary>Is Volt Downloader safe?</summary><p>Yes — no ads, no account, no telemetry and no background service. The source code is public in the <a href="https://github.com/voltdaddy/volt-downloader">GitHub repository</a>, and browser cookies are read locally and never uploaded. You can also build the installer yourself from source.</p></details>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div><strong style="color:var(--text)">Volt Downloader</strong> · Free universal video downloader for Windows 10 &amp; 11</div>
+      <div>
+        <a href="https://github.com/voltdaddy/volt-downloader">GitHub</a> · <a href="https://github.com/voltdaddy/volt-downloader/releases/latest">Download</a> · <a href="https://github.com/voltdaddy/volt-downloader/blob/main/docs/INSTALL.md">Install guide</a> · <a href="https://github.com/voltdaddy/volt-downloader/blob/main/LICENSE">License</a>
+      </div>
+    </div>
+    <p class="legal" style="margin-top:16px">Free for personal, non-commercial use only. No redistribution, resale or claiming as your own — see LICENSE. Download only material you own or have permission to save, and follow each site's terms of service. Volt Downloader is not affiliated with YouTube, Google, TikTok, ByteDance, Meta, Instagram, Facebook, Pinterest, X or any other site it can read. Bundled engines: yt-dlp (Unlicense), FFmpeg (LGPL/GPL), Deno (MIT).</p>
+    <p class="kw">Volt Downloader · free video downloader for Windows · YouTube video downloader · YouTube Shorts downloader · YouTube to MP3 320 kbps · 4K video downloader · TikTok video downloader · Instagram Reels downloader · Facebook video downloader · Pinterest video downloader · X Twitter video downloader · Vimeo downloader · subtitle and transcript downloader · yt-dlp desktop app · Windows 10 · Windows 11</p>
+  </div>
+</footer>
+</body>
+</html>
