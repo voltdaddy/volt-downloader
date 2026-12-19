@@ -26,6 +26,13 @@
   </a>
 </p>
 
+<p align="center">
+  <a href="https://voltdaddy.github.io/volt-downloader/"><strong>Website &amp; demo</strong></a> ·
+  <a href="https://github.com/voltdaddy/volt-downloader/releases/latest">Download</a> ·
+  <a href="docs/INSTALL.md">Installation guide</a> ·
+  <a href="LICENSE">License</a>
+</p>
+
 ---
 
 ## What is Volt Downloader?

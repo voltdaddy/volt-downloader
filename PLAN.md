@@ -915,3 +915,43 @@ immediately**; the cookie-bearing path recovered ~11 s later (another window las
 - Evidence: `test\suite-log.txt`, `test\suite-final-finished.png`, `test\queue-after-retry.png`,
   `test\ui-final-settings-folder.png`.
 
+
+## 19. Public GitHub release, SEO and license (2026-12-19)
+
+- **Cache cleanup before publishing** (user request): removed `F:\Volt Test`,
+  `F:\Volt Downloader`, `C:\Users\ALIF\Downloads\Volt Downloader`, `%LOCALAPPDATA%\com.volt.downloader`
+  (WebView2 cache), `%APPDATA%\com.volt.downloader\queue.json` (test history), 30 `%TEMP%` project
+  artifacts, `test\media`, `test\sites`, `test\logs`, `src-tauri\target`, `node_modules`, `dist` —
+  **19.19 GB freed**. Kept: source, `settings.json` (Firefox), updated `bin\yt-dlp.exe`, installed app,
+  `test\` scripts + final evidence, and the final installer copied to `release\` (git-ignored).
+- **GitHub:** https://github.com/voltdaddy/volt-downloader — public, `main`, account `voltdaddy`
+  (device login via Brave, `gh` credential helper). Commits: `c4af637` initial, `47d89d8` README/
+  screenshots/install guide/license, `b94f752` GitHub Pages landing page (+ later README/PLAN).
+- **License:** `LICENSE` = Volt Downloader License v1.0 — free personal non-commercial use,
+  source-available; no redistribution, no derivative works / incorporation, no commercial use, no
+  claiming authorship; third-party engines keep their own licenses (yt-dlp Unlicense, FFmpeg
+  LGPL/GPL, Deno MIT). `package.json` → `SEE LICENSE IN LICENSE`; `Cargo.toml` → `license-file`.
+- **Release:** https://github.com/voltdaddy/volt-downloader/releases/tag/v0.1.0 (`latest`), asset
+  `Volt-Downloader_0.1.0_x64-setup.exe` (108.42 MB, SHA-256
+  `22E40717ED6B3C45C0866156703C7644799D7F9BA597D2CCABD4249616EBE9C8`), plus `SHA256SUMS.txt`.
+  (GitHub replaced spaces with dots on first upload, so the asset was re-uploaded with hyphens.)
+- **GitHub Pages:** https://voltdaddy.github.io/volt-downloader/ served from `/docs` on `main`
+  (legacy build, `.nojekyll`): `docs/index.html` with meta description/keywords, Open Graph, Twitter
+  card, `SoftwareApplication` + `FAQPage` JSON-LD, screenshots, demo GIF, install steps, FAQ;
+  `robots.txt`, `sitemap.xml`, `icon.png`. Repo homepage set to the Pages URL.
+- **SEO metadata:** repo description (keywords: free universal video downloader Windows, YouTube,
+  YouTube Shorts, TikTok, Instagram, Facebook, Pinterest, 4K MP4, MP3 320 kbps, subtitles, repeat
+  downloads); 20 topics (`video-downloader`, `youtube-downloader`, `youtube-shorts-downloader`,
+  `youtube-to-mp3`, `tiktok-downloader`, `instagram-downloader`, `facebook-downloader`,
+  `pinterest-downloader`, `twitter-downloader`, `vimeo-downloader`, `4k-video-downloader`,
+  `mp3-downloader`, `subtitle-downloader`, `windows`, `tauri`, `rust`, `yt-dlp`, `ffmpeg`,
+  `desktop-app`, `free-video-downloader`).
+- **README rewritten** (SEO headings + FAQ): direct download badge → latest release, demo GIF,
+  install steps, supported-sites table, features, screenshots, FAQ, build-from-source, license/legal.
+  `docs/INSTALL.md`: full install, first download, folder, cookies, pause/resume, yt-dlp update,
+  uninstall, troubleshooting, requirements.
+- **Fresh screenshots** from the final installed build (`docs/screenshots/`):
+  `home-analyzed.png` (YouTube 2160p60 picker, Universal sidebar first), `downloads-queue.png`,
+  `repeat-downloads.png` (Me at the zoo + (2).mp4), `settings.png`; `demo.gif` built with bundled
+  FFmpeg (1100×744, 120 frames, ~288 KB). Screenshot session's test downloads/queue/cache cleaned
+  again afterwards. `package.json` + `Cargo.toml` metadata updated (description/keywords/repo/license).
